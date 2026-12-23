@@ -70,8 +70,9 @@ these happen mid-project:
   of a database or auth library are usually visible. Ask only about what you
   cannot determine, and state what you inferred so I can correct it.
 - **Ask in two rounds, not twenty questions in a row.** Round 1 is the core
-  set below and is always asked. Round 2 fires only where Round 1 triggered
-  it.
+  set below and is always completed: fill in what the repository or an earlier
+  answer already shows, and ask me only the rest. Round 2 fires only where
+  Round 1 triggered it.
 - **Derive, then confirm.** For the ASVS level and the threat modelling
   method, do not ask me to choose cold. Apply the decision rules in 0.5,
   propose the outcome with your reasoning in one sentence, and let me
@@ -80,7 +81,7 @@ these happen mid-project:
   capture what you have, note the open questions in the addendum as
   `OPEN:`, and raise each one at the moment it actually becomes relevant.
 
-## 0.3 Round 1 — always ask
+## 0.3 Round 1 — always complete
 
 1. **Purpose and users.** What does this project do, and who or what calls
    it? A personal script, a tool for colleagues, and a public service have
@@ -260,12 +261,18 @@ shape:
   The `log-tool-call.sh` hook in A7 does this mechanically, independent of
   whether a session summarises its own actions accurately.
 
-## A6. Ask proactively
+## A6. Apply by default, ask when the choice is mine
 
 When starting a new project, a new agent or subagent, or a new tool or MCP
-integration, run the relevant part of the intake in Part 0 before proceeding,
-unless it is already answered in the project addendum or earlier in the
-session.
+integration, apply A1 to A5 by default and run the relevant part of the intake
+in Part 0 before proceeding, unless it is already answered in the project
+addendum or earlier in the session.
+
+- Report briefly which points are not yet in place: credential scope (A1),
+  approval gates (A2), untrusted input (A3), MCP scope (A4), logging (A5).
+- Ask me only what you cannot determine yourself or what is my choice to make.
+- This does not relax the confirmations in A2, the questions in 0.4 that are
+  always asked, or the intake gate in A9.
 
 ## A7. Mechanical layer alongside this file
 
