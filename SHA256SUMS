@@ -1,4 +1,4 @@
-09f8909dad96b6f2db08b304a7d056cb6f5bcbbdc452aecf5eb822ed575db482  global-CLAUDE.md
+2e719e2d0f9a363cb8ef40b27e0a49c4c2ba038bb8e9b416f01bf554b2ca1cd4  global-CLAUDE.md
 f09a7046235471ffe7f087e71235edb176f30a1f8a7125bdb3bebb71f02d0164  hooks/check-destructive.sh
 3b016d05d75db482baf088152de51881e7e171217e8f249d3842cba916efd795  hooks/lib/deny-regex.py
 f293a88c84755844b9d8a929f4b654065f3b7b9ca22f4feb5162747ed07dab62  hooks/log-tool-call.sh
